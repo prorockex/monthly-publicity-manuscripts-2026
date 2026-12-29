@@ -92,6 +92,7 @@ class DraftEntryTests(unittest.TestCase):
         self.assertEqual(entry["title"], "自訂標題")
         self.assertEqual(entry["paragraphs"], ["第一段", "第二段"])
         self.assertFalse(entry["draft"])
+        self.assertEqual(entry["files"], [])
 
 
 class DocxExtractionTests(unittest.TestCase):

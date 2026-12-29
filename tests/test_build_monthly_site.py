@@ -62,6 +62,8 @@ class MonthlySiteBuildTests(unittest.TestCase):
         self.assertIn("ReviewCollection.selectedEntries", review)
         self.assertIn("目前這個月份尚無標記為入選的作品", review)
         self.assertNotIn("__DATA__", review)
+        self.assertIn("(e.files||[]).map", review)
+        self.assertNotIn("e.files?.map", review)
         self.assertNotIn("__DOCX_EXPORT__", review)
         self.assertNotIn("__REVIEW_COLLECTION__", review)
         self.assertEqual({path: digest(path) for path in protected}, before)
