@@ -361,6 +361,7 @@ def make_entry(year, month, row, index, fetched):
         "draft": bool(reasons),
         "draftReason": list(dict.fromkeys(reasons)),
         "importSource": "Google Drive",
+        "files": [],
     }
     if kind == "doc":
         entry["driveKind"] = "document"
